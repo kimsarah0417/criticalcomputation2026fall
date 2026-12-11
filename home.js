@@ -109,7 +109,7 @@ function createWork(rect) {
   close.textContent = '×';
   close.setAttribute('aria-label', 'Close ' + project.title);
   footer.append(link, close);
-  card.append(preview, footer);
+  card.append(preview);
   area.append(card);
   place(card, rect);
   const item = { card: card, project: project, cleanup: addLivePreview(project, preview) };
