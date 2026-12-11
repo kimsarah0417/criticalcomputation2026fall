@@ -323,3 +323,7 @@ button:focus-visible { outline: 1px solid #111; outline-offset: 3px; }
 .home-work-footer {
   display: none;
 }
+.live-project,
+.home-work {
+  background: transparent;
+}
